@@ -1,2 +1,0 @@
-[Ir para página](https://www.google.com.br/)
-https://www.google.com.br/
